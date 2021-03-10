@@ -1,1 +1,3 @@
-Welcome to the Greedygoblin wiki!
+Hands off my gold!
+
+![](https://imgur.com/QxLAiIH)
