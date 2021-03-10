@@ -1,3 +1,3 @@
 Hands off my gold!
 
-![Look](https://imgur.com/QxLAiIH)
+![Look](https://i.imgur.com/QxLAiIH.jpg)
