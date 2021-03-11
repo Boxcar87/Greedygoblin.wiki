@@ -3,9 +3,13 @@ Hands off my gold!
 ![Look](https://i.imgur.com/QxLAiIH.jpg)
 
 10 Mar 2021
+
 •Crash free with S11. Only coverts items 1 box wide into gold. 
+
 •Sub level 60 items with sockets and rare/magic show. 
+
 •After 60 only good bases and valuable items show. 
+
 •Includes new nearby item notifications for all high value items/runes. 
 
 11 Mar 2021
@@ -13,5 +17,7 @@ Hands off my gold!
 •Still crash free
 
 •Added support for little goblins(gold >10000 sub lvl60)
+
 •Fixed some issues with +3 Skill bases for RW items
+
 •Sound now working with nearby item notifications 
