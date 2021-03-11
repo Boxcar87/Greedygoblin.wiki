@@ -33,4 +33,4 @@
 
 •Added support for rune words on Paladin shields
 
-•Attack rate readouts for all polearms/spears
+•Attack rate readouts for all polearms/spears (note: currently inverted as opposed to d2wiki)
