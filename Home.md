@@ -5,7 +5,9 @@ Hands off my gold!
 
 **10 Mar 2021**
 
-•Crash free with S11. Only coverts items 1 box wide into gold. 
+•Crash free with S11. 
+
+•Coverts items 1 box wide into gold. 
 
 •Sub level 60 items with sockets and rare/magic show. 
 
