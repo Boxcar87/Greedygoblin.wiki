@@ -26,4 +26,6 @@ Hands off my gold!
 
 •Sound now working with nearby item notifications 
 
-•Added Support for Runewords on Socketed Armor
+•Added support for rune words on open socket armor
+
+•Added support for rune words on open socket 1H axe, polearms, and spears (others to come)
