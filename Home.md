@@ -1,6 +1,7 @@
 Hands off my gold!
 
 ![Look](https://i.imgur.com/QxLAiIH.jpg)
+![Look again](https://i.imgur.com/8ajdflb.jpg)
 
 **10 Mar 2021**
 
