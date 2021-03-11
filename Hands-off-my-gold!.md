@@ -1,4 +1,3 @@
-Hands off my gold!
 
 ![Look](https://i.imgur.com/QxLAiIH.jpg)
 ![Look again](https://i.imgur.com/IXS34pK.jpg)
