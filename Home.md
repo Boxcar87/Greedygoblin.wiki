@@ -2,7 +2,7 @@ Hands off my gold!
 
 ![Look](https://i.imgur.com/QxLAiIH.jpg)
 
-10 Mar 2021
+**10 Mar 2021**
 
 •Crash free with S11. Only coverts items 1 box wide into gold. 
 
@@ -12,7 +12,7 @@ Hands off my gold!
 
 •Includes new nearby item notifications for all high value items/runes. 
 
-11 Mar 2021
+**11 Mar 2021**
 
 •Still crash free
 
