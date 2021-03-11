@@ -9,9 +9,9 @@
 
 •Coverts items 1 box wide into gold. 
 
-•Sub level 60 items with sockets and rare/magic show. 
+•Sub character level 60, items with sockets and rare/magic show. 
 
-•After 60 only good bases and valuable items show. 
+•After 60, only good bases and valuable items show. 
 
 •Includes new nearby item notifications for all high value items/runes. 
 
