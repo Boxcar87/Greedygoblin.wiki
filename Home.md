@@ -24,3 +24,5 @@ Hands off my gold!
 •Fixed some issues with +3 Skill bases for RW items
 
 •Sound now working with nearby item notifications 
+
+•Added Support for Runewords on Socketed Armor
