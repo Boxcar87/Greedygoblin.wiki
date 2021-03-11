@@ -9,7 +9,9 @@ Hands off my gold!
 •Includes new nearby item notifications for all high value items/runes. 
 
 11 Mar 2021
+
 •Still crash free
+
 •Added support for little goblins(gold >10000 sub lvl60)
 •Fixed some issues with +3 Skill bases for RW items
 •Sound now working with nearby item notifications 
