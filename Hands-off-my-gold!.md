@@ -28,3 +28,7 @@
 •Added support for rune words on open socket armor
 
 •Added support for rune words on open socket 1H axe, polearms, and spears (others to come)
+
+**11 Mar 2021**
+
+•Added support for rune words on Paladin shields
