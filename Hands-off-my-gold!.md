@@ -62,9 +62,3 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 •Attack rate readouts for all polearms/spears (note: currently inverted as opposed to d2wiki)
 
-•
-
-
-**Other**
-
-*I'm working on a new MMO if you like that sort of stuff check out https://discord.gg/pSUG5wUEg5 *
