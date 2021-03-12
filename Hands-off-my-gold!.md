@@ -1,3 +1,18 @@
+GreedyGoblin is a generic filter, I don't go line by line editing every possible item. Here's how it works:
+
+Any Elite tier item is displayed in Dark green
+
+Any Superior Elite tier item will have red accents
+
+Spears and polearms over 4OS are shown
+
+0 and 4OS shields show after 60, before 60 2/3 OS show as well. Ethereal paladin shields show after 60.
+
+OOC, any rune Lem+, and high value items have alerts and a sexy female voice
+
+Any crap item that is 1 box wide first gets checked for gold value, if worth enough it will show up as its value
+
+After 60 Scepter bases don't show, I haven't built the filter around those yet. So if you're wanting to make a runeword in a scepter, temporarily disable GreedyGoblin.
 
 ![Look](https://i.imgur.com/QxLAiIH.jpg)
 ![Look again](https://i.imgur.com/IXS34pK.jpg)
