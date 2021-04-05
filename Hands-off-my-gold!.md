@@ -66,9 +66,9 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 •Massive update to the way quality of items are handled
 
-•Superior items now have Green annotation
+•Superior items now have green annotation
 
-•Eth items now have Purple annotation with grey name
+•Eth items now have purple annotation with grey name
 
 •Socketed items look the same but are handled differently in script
 
