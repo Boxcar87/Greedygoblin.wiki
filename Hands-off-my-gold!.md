@@ -4,10 +4,6 @@ Here's how it works:
 
 Ethereal items have a purple ETH prior to name
 
-Any Elite tier item is displayed in Dark green
-
-Any Superior Elite tier item will have red accents
-
 Spears and polearms over 4OS are shown
 
 0/5/6 OS Berserker axe are shown
