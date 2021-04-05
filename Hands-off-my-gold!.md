@@ -62,3 +62,22 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 •Attack rate readouts for all polearms/spears (note: currently inverted as opposed to d2wiki)
 
+**4 Apr 2021**
+
+•Massive update to the way quality of items are handled
+
+•Superior items now have Green annotation
+
+•Eth items now have Purple annotation with grey name
+
+•Socketed items look the same but are handled differently in script
+
+•Bows/Xbows received massive filtering changes. Only 0 and 4OS Greatbows show now.
+
+•Skills now compound on each other (Wands/Staves/Claws) ie: White base will show +BS/+CE inline. Modular by design giving a more simple view while on ground.
+
+•Small revisions to some bases that should only show when Ethereal
+
+•General styling changes for high value drops
+
+•Made it easier to be greedy with high value runes/drops (Big box mode for stealing from unworthy players in your maps)
