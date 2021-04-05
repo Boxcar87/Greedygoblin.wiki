@@ -27,7 +27,7 @@ Any crap item that is 1 box wide first gets checked for gold value, if worth eno
 After 60 Scepter bases don't show, I haven't built the filter around those yet. So if you're wanting to make a runeword in a scepter, temporarily disable GreedyGoblin.
 
 ![Look](https://i.imgur.com/QxLAiIH.jpg)
-![Look again](https://i.imgur.com/IXS34pK.jpg)
+![Look again](https://i.imgur.com/5RJXtmD.jpg)
 ![Look thrice](https://i.imgur.com/wbLP9ME.jpg)
 
 **10 Mar 2021**
