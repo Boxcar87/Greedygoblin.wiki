@@ -25,12 +25,6 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 ![Look again](https://i.imgur.com/5RJXtmD.jpg)
 ![Look thrice](https://i.imgur.com/wbLP9ME.jpg)
 
-**20 Mar 2024**
-
-•Updated to functionally work with P21-Shungite.
-
-•No features added.
-
 **10 Mar 2021**
 
 •Crash free with S11. 
@@ -82,3 +76,10 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 •General styling changes for high value drops
 
 •Made it easier to be greedy with high value runes/drops (Big box mode for stealing from unworthy players in your maps)
+
+**20 Mar 2024**
+
+•Updated to functionally work with P21-Shungite.
+
+•No features added.
+
