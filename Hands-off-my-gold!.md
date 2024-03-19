@@ -26,7 +26,9 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 ![Look thrice](https://i.imgur.com/wbLP9ME.jpg)
 
 **20 Mar 2024**
+
 •Updated to functionally work with P21-Shungite.
+
 •No features added.
 
 **10 Mar 2021**
