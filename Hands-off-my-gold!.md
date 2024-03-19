@@ -1,7 +1,5 @@
 GreedyGoblin is a generic filter, I don't go line by line editing every possible item. I have constructed the script in a very readable manner, if you want to edit it some please feel free and just rename it so it saves. If you don't want a certain item to show, you can delete that block or comment it out, either will work. If you want something else to show, please add it in accordingly to prevent issues. POD scripts read in order of tier, so you need to label Superior items > Non-magic items > Inferior items, from top to bottom.
 
-*Updated to functionally work with P21-Shungite, no features added*
-
 Here's how it works:
 
 Ethereal items have a purple ETH prior to name
@@ -26,6 +24,10 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 ![Look again](https://i.imgur.com/5RJXtmD.jpg)
 ![Look thrice](https://i.imgur.com/wbLP9ME.jpg)
+
+**20 Mar 2024**
+•Updated to functionally work with P21-Shungite.
+•No features added.
 
 **10 Mar 2021**
 
