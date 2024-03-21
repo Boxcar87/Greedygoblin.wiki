@@ -83,3 +83,8 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 •No features added.
 
+**21 Mar 2024**
+
+•Various bug fixes
+
+•Style update
