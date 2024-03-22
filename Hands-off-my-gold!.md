@@ -26,7 +26,7 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 ![Look thrice](https://i.imgur.com/wbLP9ME.jpg)
 
 **10 Mar 2021**
-
+```
 •Crash free with S11. 
 
 •Coverts items 1 box wide into gold. 
@@ -36,7 +36,7 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 •After 60, only good bases and valuable items show. 
 
 •Includes new nearby item notifications for all high value items/runes.
-
+```
 **11 Mar 2021**
 
 •Still crash free
