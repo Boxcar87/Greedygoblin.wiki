@@ -38,7 +38,7 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 •Includes new nearby item notifications for all high value items/runes.
 ```
 **11 Mar 2021**
-
+```
 •Still crash free
 
 •Added support for little goblins(gold >10000 sub lvl60)
@@ -50,15 +50,15 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 •Added support for rune words on open socket armor
 
 •Added support for rune words on open socket 1H axe, polearms, and spears (others to come)
-
+```
 **12 Mar 2021**
-
+```
 •Added support for rune words on Paladin shields
 
 •Attack rate readouts for all polearms/spears (note: currently inverted as opposed to d2wiki)
-
+```
 **4 Apr 2021**
-
+```
 •Massive update to the way quality of items are handled
 
 •Superior items now have green annotation
@@ -76,15 +76,16 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 •General styling changes for high value drops
 
 •Made it easier to be greedy with high value runes/drops (Big box mode for stealing from unworthy players in your maps)
-
+```
 **20 Mar 2024**
-
+```
 •Updated to functionally work with P21-Shungite.
 
 •No features added.
-
+```
 **21 Mar 2024**
-
+```
 •Various bug fixes
 
 •Style update
+```
