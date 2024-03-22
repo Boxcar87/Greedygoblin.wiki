@@ -25,7 +25,7 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 ![Look again](https://imgur.com/WnJGjbR.jpg)
 ![Look thrice](https://i.imgur.com/wbLP9ME.jpg)
 
-```**10 Mar 2021**
+**10 Mar 2021**
 
 •Crash free with S11. 
 
@@ -35,7 +35,7 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 •After 60, only good bases and valuable items show. 
 
-•Includes new nearby item notifications for all high value items/runes. ```
+•Includes new nearby item notifications for all high value items/runes.
 
 **11 Mar 2021**
 
@@ -77,11 +77,11 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 •Made it easier to be greedy with high value runes/drops (Big box mode for stealing from unworthy players in your maps)
 
-`**20 Mar 2024**
+**20 Mar 2024**
 
 •Updated to functionally work with P21-Shungite.
 
-•No features added.`
+•No features added.
 
 **21 Mar 2024**
 
