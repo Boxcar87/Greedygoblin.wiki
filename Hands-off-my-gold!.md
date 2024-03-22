@@ -49,7 +49,7 @@ After 60 Scepter bases don't show, I haven't built the filter around those yet. 
 
 •Added support for rune words on open socket armor
 
-•Added support for rune words on open socket 1H axe, polearms, and spears (others to come)```
+•Added support for rune words on open socket 1H axe, polearms, and spears (others to come) ```
 
 ```**12 Mar 2021**
 
