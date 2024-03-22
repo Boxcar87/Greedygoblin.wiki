@@ -10,7 +10,7 @@ Ethereal items have a purple ETH prior to name
 `
 
 `
-Spears and polearms over 4OS are shown
+Spears and polearms No socket and over 4OS are shown
 `
 
 `
